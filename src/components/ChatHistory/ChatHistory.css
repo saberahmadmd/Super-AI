@@ -1,0 +1,80 @@
+.history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--subtle-text);
+  font-size: 14px;
+  font-weight: 500;
+  margin: 15px 0 10px 0;
+  padding: 0 5px;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 10px;
+  margin-bottom: 5px;
+  border-radius: 8px;
+  color: var(--subtle-text);
+  transition: background-color 0.2s;
+  font-size: 14px;
+}
+
+.history-item-content {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  cursor: pointer;
+  user-select: none;
+  overflow: hidden;
+}
+
+.history-item-content span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.history-item:hover {
+  background-color: var(--accent-color);
+}
+
+.active-history-item {
+  background-color: var(--accent-color) !important;
+  color: var(--text-color) !important;
+}
+
+
+.delete-chat-btn,
+.clear-all-btn {
+  background: none;
+  border: none;
+  color: var(--subtle-text);
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  transition: opacity 0.2s, color 0.2s;
+}
+
+.delete-chat-btn {
+  margin-left: 10px;
+  opacity: 0;
+}
+
+.history-item:hover .delete-chat-btn {
+  opacity: 1;
+}
+
+.delete-chat-btn:hover,
+.clear-all-btn:hover {
+  color: #ff4d4d;
+  background-color: #3d3d42;
+}
+
+.no-history {
+  font-size: 14px;
+  color: var(--subtle-text);
+  padding: 10px;
+  text-align: center;
+}

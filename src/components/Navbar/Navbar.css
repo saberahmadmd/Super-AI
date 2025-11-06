@@ -1,0 +1,160 @@
+/* Navbar.css */
+.navbar {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: rgba(30, 30, 31, 0.9);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-soft);
+  width: 100%;
+}
+
+.nav-left,
+.nav-center,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-left {
+  flex-basis: var(--sidebar-width);
+}
+
+.nav-brand {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.brand-c {
+  color: var(--accent-blue);
+  margin-right: 2px;
+}
+
+.nav-icon-btn {
+  background: none;
+  border: none;
+  color: var(--text-light);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.nav-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Center Model Selector */
+.model-selector-wrapper {
+  display: flex;
+  gap: 12px;
+  background: var(--card-bg);
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid var(--border-soft);
+  position: relative;
+}
+
+.model-version {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 4px;
+}
+
+.star-icon {
+  color: #fcd34d;
+  /* Yellow star */
+}
+
+.model-select-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: none;
+  color: var(--text-light);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.model-dropdown-container {
+  position: relative;
+}
+
+.model-dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: var(--card-bg);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  padding: 4px;
+  min-width: 180px;
+  z-index: 60;
+}
+
+.model-dropdown button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  background: none;
+  border: none;
+  color: var(--text-light);
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.model-dropdown button:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.model-dropdown button.active {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--accent-blue);
+  font-weight: 600;
+}
+
+/* Right New Chat Button */
+.new-chat-btn {
+  background: var(--accent-blue);
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.new-chat-btn:hover {
+  background: #2563eb;
+}
+
+@media (max-width: 768px) {
+  .nav-center {
+    display: none;
+  }
+
+  .new-chat-btn {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+}

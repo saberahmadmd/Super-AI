@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, system-ui, "Segoe UI", Roboto, Arial;
+  background: var(--bg);
+  color: #e6eef6
+}
+
+button {
+  font-family: inherit
+}

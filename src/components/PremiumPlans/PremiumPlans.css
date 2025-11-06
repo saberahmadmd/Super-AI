@@ -1,0 +1,107 @@
+.premium-modal {
+  max-width: 1000px;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.plan-card {
+  padding: 25px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--accent-color);
+  transition: transform 0.2s;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+}
+
+.primary-plan {
+  background-color: var(--upgrade-bg);
+  border-color: var(--upgrade-btn);
+  box-shadow: 0 0 15px rgba(138, 43, 226, 0.3);
+}
+
+.plan-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.plan-name {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.star-icon {
+  display: inline-block;
+  margin-left: 5px;
+  color: var(--highlight-color);
+}
+
+.price-tag {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--upgrade-btn);
+}
+
+.primary-plan .price-tag {
+  color: var(--highlight-color);
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 30px 0;
+  flex-grow: 1;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--subtle-text);
+}
+
+.primary-plan .feature-item {
+  color: var(--text-color);
+}
+
+.feature-check-icon {
+  color: var(--success-color);
+  margin-right: 10px;
+}
+
+.select-plan-btn {
+  padding: 12px 20px;
+  border-radius: 25px;
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: auto;
+}
+
+.primary-btn {
+  background-color: var(--upgrade-btn);
+}
+
+.primary-btn:hover {
+  background-color: #7b24e6;
+}
+
+.secondary-btn {
+  background-color: var(--accent-color);
+}
+
+.secondary-btn:hover {
+  background-color: #6a6a72;
+}

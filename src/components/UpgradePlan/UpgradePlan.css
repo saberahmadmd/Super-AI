@@ -1,0 +1,59 @@
+.upgrade-plan-widget {
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.upgrade-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.upgrade-icon {
+  font-size: 24px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px;
+  border-radius: 8px;
+  line-height: 1;
+}
+
+.upgrade-text {
+  flex-grow: 1;
+}
+
+.upgrade-title {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.upgrade-description {
+  font-size: 12px;
+  opacity: 0.95;
+}
+
+.upgrade-action {
+  width: 100%;
+}
+
+.upgrade-btn {
+  width: 100%;
+  background: white;
+  color: #667eea;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.upgrade-btn:hover {
+  background: #f0f0f0;
+  transform: translateY(-2px);
+}

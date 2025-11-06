@@ -1,0 +1,76 @@
+.profile-modal {
+  max-width: 500px;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile-avatar-large {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--upgrade-btn);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 32px;
+  margin: 0 auto 15px;
+  color: white;
+}
+
+.profile-name {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: var(--text-color);
+}
+
+.profile-email {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--subtle-text);
+  font-size: 16px;
+}
+
+.icon-margin {
+  margin-right: 10px;
+}
+
+.settings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.setting-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  color: var(--text-color);
+  font-size: 16px;
+}
+
+.setting-item:hover {
+  background-color: var(--accent-color);
+}
+
+.logout-item {
+  margin-top: 10px;
+  border-top: 1px solid var(--accent-color);
+  padding-top: 20px;
+}
+
+.red-icon {
+  color: #ff4d4d;
+}
+
+.logout-item:hover .red-icon {
+  color: #ff1a1a;
+}
