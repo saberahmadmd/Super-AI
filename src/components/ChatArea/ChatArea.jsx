@@ -197,7 +197,7 @@ const ChatArea = ({ user, activeChat, setChatHistory, createNewChat, toggleSideb
         {showWelcomeScreen ? (
           <div className="welcome-section">
             <div className="welcome-avatar"></div>
-            <p className="welcome-greeting">{greeting}, **{user.name}**</p>
+            <p className="welcome-greeting">{greeting}, {(user.name).toUpperCase()}</p>
             <h1 className="welcome-question">How can I assist you today?</h1>
             <div className="prompt-cards-grid">
               {promptCards.map((card, index) => (
